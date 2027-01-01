@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.1] - 2027-01-01
+
+### Changed
+
+- Dependencies updated, including `pin-project-lite` (the previous version was yanked from crates.io).
+- Docker image based on Alpine 3.25.
+
 ## [1.3.0] - 2026-10-24
 
 Maintained fork of [HON95/prometheus-nut-exporter](https://github.com/HON95/prometheus-nut-exporter).
